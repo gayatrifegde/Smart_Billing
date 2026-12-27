@@ -211,7 +211,7 @@ The Analytics dashboard includes visual representations of:
 
 **Gayatri Fegade**
 
-GitHub: [Add your GitHub profile link](https://github.com/)
+GitHub: [Add your GitHub profile link](https://github.com/gayatrifegde/)
 
 ---
 
