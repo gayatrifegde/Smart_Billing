@@ -213,6 +213,3 @@ The Analytics dashboard includes visual representations of:
 
 GitHub: [https://github.com/gayatrifegde/](https://github.com/gayatrifegde/)
 
----
-
-⭐ If you find this project useful, consider giving it a star!
